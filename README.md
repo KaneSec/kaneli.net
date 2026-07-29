@@ -1,22 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# kaneli.net
 
-## Getting Started
+Personal website of Kane Li, PhD — Data Science and AI leader, researcher, educator and writer.
 
-First, run the development server:
+## Stack
+
+- **Next.js 16** (App Router)
+- **React 19**
+- **TypeScript**
+- **Tailwind CSS v4**
+- **Node.js 24 / npm**
+
+## Commands
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev      # start dev server at localhost:3000
+npm run build    # production build
+npm run lint     # ESLint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/
+  app/           # App Router pages and layouts
+  components/    # Reusable React components
+  content/       # Structured content data (profile, experience, academic, publications)
+public/          # Static assets
+```
+
+## Content
+
+All site content lives in `src/content/`:
+
+| File | Purpose |
+|---|---|
+| `profile.ts` | Personal info, bio, links, focus areas, expertise, education |
+| `experience.ts` | Industry roles with responsibilities, projects and awards |
+| `academic.ts` | Teaching roles with course lists and teaching periods |
+| `publications.ts` | Research publications (links to Google Scholar) |
+
+To update content, edit the relevant file in `src/content/`. No code changes needed for most updates.
+
+## Routes
+
+| Route | Page |
+|---|---|
+| `/` | Home |
+| `/experience` | Industry Experience |
+| `/academic` | Academic — Teaching & Publications |
+| `/blog` | Blog (coming soon) |
+| `/about` | About |
+| `/contact` | Contact |
+
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
