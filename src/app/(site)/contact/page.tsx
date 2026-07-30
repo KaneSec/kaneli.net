@@ -15,7 +15,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Get in Touch"
-        intro="Enquiries about research, data science, education and writing are welcome."
+        intro="Open to Data Science and AI leadership opportunities, collaborations and other professional enquiries. I'd be pleased to hear from you."
       />
       <div className="mx-auto max-w-5xl px-6 py-16">
         <div className="flex max-w-lg flex-col gap-10">
