@@ -34,8 +34,8 @@ export interface Profile {
   credential: string;
   /** One-line role descriptor shown in the hero */
   tagline: string;
-  /** Two supporting tag lines shown beneath the tagline */
-  subtags: [string, string];
+  /** Tag lines shown beneath the tagline */
+  subtags: string[];
   /**
    * Bio paragraph for the Home and About pages.
    * TODO: supply bio text
@@ -66,10 +66,12 @@ export interface Profile {
 const profile: Profile = {
   name: "Kane Li",
   credential: "PhD",
-  tagline: "Data Science and AI leader, researcher, educator and writer.",
+  tagline: "Leading Data Science, AI and Innovation for Business Impact",
   subtags: [
-    "Advancing the practice of Data Science and AI",
-    "Bridging research, industry and education",
+    "Data Science Leadership",
+    "AI Strategy & Delivery",
+    "Business Transformation & Impact",
+    "Team & Capability Building",
   ],
   // TODO: supply bio paragraph
   bio: "Data Science and AI leader with 15+ years of experience building data products, machine learning systems, and large-scale analytics platforms across enterprise, government, academia, and technology. Most recently Head of Data Science & AI at Pearson (Faethm AI), leading global multidisciplinary teams to deliver production-grade AI systems and workforce intelligence products used across global markets. Experienced in building high-performing teams, defining AI strategy, and delivering solutions that balance scientific rigour with pragmatic business execution.",
@@ -80,22 +82,22 @@ const profile: Profile = {
     {
       title: "Data Science & AI Leadership",
       description:
-        "15+ years building and leading data science teams, defining AI strategy, and delivering enterprise-scale AI systems and data products across global organisations.",
+        "Leading multidisciplinary teams and setting clear strategies that turn complex data, AI and analytics opportunities into scalable products and organisational outcomes.",
     },
     {
-      title: "Information Visualisation",
+      title: "AI Strategy & Business Transformation",
       description:
-        "Researcher and practitioner in information visualisation and visual analytics, with 30+ peer-reviewed publications including Best Paper Awards and multiple patents.",
+        "Translating business challenges into practical AI capabilities, trusted operating models and enterprise solutions that create measurable value.",
     },
     {
-      title: "Education & Mentorship",
+      title: "Team & Capability Building",
       description:
-        "Designed and delivered 30+ courses across four universities in Data Science, AI, and Analytics. Recipient of multiple teaching awards for excellence in education and learner outcomes.",
+        "Building high-performing teams, developing technical and leadership capability, and creating environments where specialists can collaborate and succeed.",
     },
     {
-      title: "Writing & Communication",
+      title: "Research, Education & Communication",
       description:
-        "Author of 30+ peer-reviewed publications and books in Data Science and AI. Communicates complex data science concepts across technical and executive audiences.",
+        "Connecting research with industry practice through 30+ peer-reviewed publications and 30+ university courses, while making complex ideas clear to technical, executive and broader audiences.",
     },
   ],
   // Populated from CV

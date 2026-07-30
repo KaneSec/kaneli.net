@@ -4,7 +4,7 @@ import profile from "@/content/profile";
 
 export const metadata: Metadata = {
   title: "Kane Li",
-  description: profile.tagline,
+  description: "Leading Data Science, AI and Innovation for Business Impact",
 };
 
 const navCards = [
@@ -31,35 +31,33 @@ export default function HomePage() {
       {/* ── Hero ───────────────────────────────────────────────── */}
       <section className="border-b border-[var(--color-border)] bg-white">
         <div className="mx-auto max-w-5xl px-6 py-24 sm:py-32">
-          <h1 className="mb-6 text-[var(--color-text-primary)]">
-            {profile.name}
+          {/* Headline */}
+          <h1
+            className="mb-8 max-w-3xl text-[var(--color-text-primary)]"
+            style={{ fontSize: "clamp(1.625rem, 3.5vw, 2.5rem)" }}
+          >            {profile.tagline}
           </h1>
-          <p className="max-w-2xl text-xl leading-relaxed text-[var(--color-text-muted)]">
-            {profile.tagline}
-          </p>
-          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-1">
+
+          {/* Tags */}
+          <div className="mb-10 flex flex-wrap gap-2">
             {profile.subtags.map((tag) => (
               <span
                 key={tag}
-                className="font-mono text-sm text-[var(--color-text-muted)]"
+                className="inline-flex items-center rounded-full border border-[var(--color-border)] px-4 py-1.5 text-sm font-medium text-[var(--color-text-primary)]"
               >
                 {tag}
               </span>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* ── Bio ────────────────────────────────────────────────── */}
-      {profile.bio && (
-        <section className="border-b border-[var(--color-border)] bg-[var(--color-surface-subtle)]">
-          <div className="mx-auto max-w-5xl px-6 py-16">
-            <p className="max-w-2xl text-lg leading-relaxed text-[var(--color-text-primary)]">
+          {/* Bio */}
+          {profile.bio && (
+            <p className="max-w-2xl text-lg leading-relaxed text-[var(--color-text-muted)]">
               {profile.bio}
             </p>
-          </div>
-        </section>
-      )}
+          )}
+        </div>
+      </section>
 
       {/* ── Focus Areas ────────────────────────────────────────── */}
       <section className="border-b border-[var(--color-border)] bg-white">
