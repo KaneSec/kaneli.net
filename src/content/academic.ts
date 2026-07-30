@@ -40,7 +40,7 @@ const academic: AcademicRole[] = [
     startDate: "November 2019",
     endDate: "June 2022",
     description:
-      "Led curriculum design and delivery across RMIT's online and campus data science programs. Coordinated Data Visualisation & Communication, recognised as one of the Top Five courses by OSI, School of Science (2022). Recipient of the RMITOnline Star Facilitator Award (2021) and RMITOnline Rising Star Award (2020).",
+      "Led curriculum design and delivery across RMIT's online and campus data science programs. Coordinated Data Visualisation & Communication, recognised as one of the Top Five courses by OSI, School of Science (2022). Recipient of the Star Facilitator Award (2021) and Rising Star Facilitator Award (2020).",
     courses: [
       { name: "Data Visualisation & Communication", periods: "S1 2022 (Course Coordinator)" },
       { name: "Data Visualisation & Communicating Insights in Business", periods: "Subject Matter Expert / Course Designer" },
@@ -48,7 +48,7 @@ const academic: AcademicRole[] = [
       { name: "Data Wrangling", periods: "TP3 2020, TP1 2021, S1 2021" },
       { name: "Practical Data Science with Python", periods: "TP4 2020, TP2 2021, TP6 2021" },
       { name: "Applied Analytics", periods: "TP5 2020, TP3 2021, TP1 2022" },
-      { name: "Big Data Analysis (VIS week), Guest Lecturer", periods: "S1 2020" },
+      { name: "Big Data Analysis (VIS Week)", periods: "S1 2020 (Guest Lecturer)" },
     ],
   },
   {
@@ -89,7 +89,7 @@ const academic: AcademicRole[] = [
     courses: [
       { name: "Data Visualisation", periods: "2020, 2021" },
       { name: "Data Wrangling", periods: "2018, 2019, 2020" },
-      { name: "Data Exploration and Visualisation, Guest Tutor", periods: "S1 2019" },
+      { name: "Data Exploration and Visualisation", periods: "S1 2019 (Guest Tutor)" },
     ],
   },
   {
@@ -100,8 +100,8 @@ const academic: AcademicRole[] = [
     startDate: "2011",
     endDate: "2014",
     courses: [
-      { name: "Operating System, Tutor", periods: "S1 2012" },
-      { name: "Computer Science Courses, Guest Tutor", periods: "S2 2011, S2 2014" },
+      { name: "Operating System", periods: "S1 2012" },
+      { name: "Computer Science Courses", periods: "S2 2011, S2 2014 (Guest Tutor)" },
     ],
   },
 ];

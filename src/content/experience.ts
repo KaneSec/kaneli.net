@@ -48,11 +48,11 @@ const experience: Role[] = [
       "Led the Data Science & AI function, managing a multidisciplinary team of 18+ across Data Science, AI Engineering, Ontology, and Data Platforms, delivering workforce intelligence products used by enterprise and government clients globally.",
     responsibilities: [
       "Defined and executed annual Data Science & AI strategies and quarterly OKRs, aligning product, engineering, and commercial priorities to deliver occupation, skills, task, and technology intelligence capabilities across APIs, DaaS, and SaaS platforms.",
-      "Built and led a high-performing team of 18+ Data Scientists, AI Engineers, Ontologists, and Platform specialists, achieving one of the highest Gallup engagement scores across Pearson (4.5+/5.0) while successfully navigating a major organisational transformation.",
+      "Built and led a high-performing team of 18+ Data Scientists, AI Engineers, Ontologists, and platform specialists, achieving one of the highest Gallup engagement scores across Pearson (4.5+/5.0) while successfully navigating a major organisational transformation.",
       "Led development and governance of workforce ontologies covering 1,400+ occupations, 8,000+ skills, and 20,000+ tasks, forming the foundation of workforce intelligence products and APIs used by enterprise and government clients globally.",
       "Led development of large-scale AI and analytics systems built on 100M+ job advertisements annually and 600M+ historical job records, enabling workforce planning, skills intelligence, and labour-market analytics across AU, CA, UK, and US.",
       "Established organisation-wide standards for model verification, validation, evaluation, monitoring, and deployment across machine learning, predictive analytics, and generative AI initiatives.",
-      "Led the Data Science & AI capability transition during Pearson\u2019s global operating model transformation, including international team design, knowledge transfer, and establishment of a new data science and AI team.",
+      "Led the Data Science & AI capability transition during Pearson’s global operating model transformation, including international team design, knowledge transfer, and establishment of a new Data Science & AI team.",
     ],
     awards: [
       {
@@ -95,9 +95,8 @@ const experience: Role[] = [
     startDate: "August 2023",
     endDate: "August 2025",
     description:
-      "Managed a team of 8+ data scientists and AI engineers responsible for developing workforce intelligence models, ontology systems, APIs, and analytics products. Grew the team by over 50%, establishing standards for model development, evaluation, deployment, and stakeholder engagement.",
+      "Managed a team of 8+ Data Scientists and AI Engineers responsible for developing workforce intelligence models, ontology systems, APIs, and analytics products. Grew the team by over 50%, establishing standards for model development, evaluation, deployment, and stakeholder engagement.",
     responsibilities: [
-      "Grew and led a team of Data Scientists and AI Engineers by over 50%, establishing standards for model development, evaluation, deployment, and stakeholder engagement.",
       "Designed and delivered machine learning and AI models for occupation mapping, skills extraction, skill proficiency estimation, and task intelligence, transforming 100M+ annual job advertisements into workforce insights.",
       "Developed large-scale analytics pipelines processing hundreds of millions of historical job advertisements, enabling identification of emerging skills, workforce trends, and career pathways across global labour markets.",
     ],

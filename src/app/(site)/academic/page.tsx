@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function AcademicPage() {
   return (
     <>
-      <PageHeader eyebrow="Academic" title="Academic" />
+      <PageHeader eyebrow="Teaching & Research" title="Academic" />
       <div className="mx-auto max-w-5xl px-6 py-16 flex flex-col gap-20">
 
         {/* ── Teaching ─────────────────────────────────────────── */}
