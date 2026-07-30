@@ -219,9 +219,50 @@ const experience: Role[] = [
       "Led development of machine learning and visual analytics solutions for large-scale time-series anomaly detection. Delivered systems supporting near real-time monitoring and early detection of critical anomalies in public sector data, collaborating with technical and business stakeholders to translate complex analytical requirements into scalable, production-ready solutions.",
   },
   {
+    id: "uni-teaching",
+    company: "University of Adelaide, RMIT & Monash University",
+    title: "Course Coordinator, Lecturer & Lead Academic Facilitator, Data Science",
+    location: "Australia",
+    startDate: "July 2018",
+    endDate: "June 2022",
+    responsibilities: [
+      "Led the design, development, and delivery of university-level Data Science and AI programs across undergraduate, postgraduate, and professional education, ensuring academic quality, learner outcomes, and industry relevance.",
+      "Delivered 30+ courses across Data Science, AI, Business Analytics, and Programming, including Python, R, Julia, Machine Learning, Statistics, Applied Data Science, Big Data Analytics, Data Engineering, Data Wrangling, Data Visualisation, Decision Science, Research Methods, Human Factors & Ethics, and industry-based Data Science Capstone projects.",
+      "Managed teaching teams and delivery operations, establishing scalable learning frameworks that supported thousands of learners and consistently achieved strong student satisfaction outcomes.",
+      "Partnered with Student Success, Academic, and University stakeholders to enhance learner engagement, retention, and academic outcomes, helping grow the University of Adelaide's Master of Data Science (online) program enrolments by more than 100% within two years.",
+    ],
+    awards: [
+      {
+        name: "Top Five Courses by OSI",
+        year: "2022",
+        status: "Winner",
+        description: "School of Science, RMIT University.",
+      },
+      {
+        name: "Star Facilitator Award",
+        year: "2021",
+        status: "Winner",
+        description: "RMIT University.",
+      },
+      {
+        name: "Rising Star Facilitator Award",
+        year: "2020",
+        status: "Winner",
+        description: "RMIT University.",
+      },
+      {
+        name: "Best Teaching Award Nomination",
+        year: "2021 | 2020 | 2019",
+        status: "Nomination",
+        description: "Monash University.",
+      },
+    ],
+  },
+  {
     id: "rmit-utas-research",
     company: "RMIT University & University of Tasmania",
-    title: "Data Science Research Officer & Research Assistant",
+    title: "Data Science Researcher",
+    location: "Melbourne, VIC",
     startDate: "2014",
     endDate: "2019",
     description:
@@ -229,7 +270,7 @@ const experience: Role[] = [
   },
   {
     id: "sichuan-team-lead",
-    company: "Sichuan University",
+    company: "Vision Computing Lab, Sichuan University",
     title: "Team Lead, Data Visualisation",
     location: "Chengdu, China",
     startDate: "2011",
