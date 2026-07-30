@@ -16,6 +16,9 @@ export interface Project {
 export interface Award {
   name: string;
   year?: string;
+  /** e.g. "Winner" | "Honourable Mention" */
+  status?: string;
+  peerNominated?: boolean;
   description?: string;
 }
 
@@ -49,24 +52,38 @@ const experience: Role[] = [
       "Led development and governance of workforce ontologies covering 1,400+ occupations, 8,000+ skills, and 20,000+ tasks, forming the foundation of workforce intelligence products and APIs used by enterprise and government clients globally.",
       "Led development of large-scale AI and analytics systems built on 100M+ job advertisements annually and 600M+ historical job records, enabling workforce planning, skills intelligence, and labour-market analytics across AU, CA, UK, and US.",
       "Established organisation-wide standards for model verification, validation, evaluation, monitoring, and deployment across machine learning, predictive analytics, and generative AI initiatives.",
-      "Led the Data Science & AI capability transition during Pearson\u2019s global operating model transformation, including international team design, knowledge transfer, and establishment of a new AI Centre of Excellence.",
+      "Led the Data Science & AI capability transition during Pearson\u2019s global operating model transformation, including international team design, knowledge transfer, and establishment of a new data science and AI team.",
     ],
     awards: [
       {
         name: "Connector Award",
         year: "2025",
+        status: "Winner",
+        peerNominated: true,
         description:
-          "Peer-nominated; recognised for cross-functional leadership and organisational impact.",
+          "Recognised for bringing people, ideas and functions together, breaking down silos, enabling smoother delivery and helping teams achieve more together.",
       },
       {
         name: "Walking Wiki Award",
         year: "2025",
-        description: "Honourable Mention.",
+        status: "Honourable Mention",
+        peerNominated: true,
+        description:
+          "Recognised as a trusted source of knowledge who generously shares expertise, helps unblock others and raises the performance of the wider team.",
       },
       {
         name: "Path-Finder Award",
         year: "2025",
-        description: "Honourable Mention.",
+        status: "Honourable Mention",
+        peerNominated: true,
+        description:
+          "Recognised for bringing clarity to complex problems, navigating ambiguity and helping teams move forward with confidence.",
+      },
+      {
+        name: "Most Kudos Given to Team Members",
+        year: "2025",
+        description:
+          "Recognised for giving the most Kudos across the team and consistently celebrating colleagues\u2019 contributions, achievements and impact.",
       },
     ],
   },
@@ -110,14 +127,18 @@ const experience: Role[] = [
       {
         name: "Going the Extra Mile Award",
         year: "2024",
+        status: "Winner",
+        peerNominated: true,
         description:
-          "Peer-nominated; recognised for consistently supporting colleagues and teams beyond role expectations.",
+          "Recognised for consistently supporting colleagues and teams beyond role expectations.",
       },
       {
         name: "Team Spirit Award",
         year: "2023",
+        status: "Winner",
+        peerNominated: true,
         description:
-          "Peer-nominated; recognised for exceptional collaboration, mentorship, and positive team impact.",
+          "Recognised for exceptional collaboration, mentorship, and positive team impact.",
       },
     ],
   },
@@ -153,14 +174,22 @@ const experience: Role[] = [
     ],
     awards: [
       {
-        name: "Greatest Demo Award",
-        year: "2022",
-        description: "Individual award.",
+        name: "People's Choice Team Award",
+        year: "2023",
+        status: "Winner",
+        description: "Hackathon team award.",
       },
       {
         name: "People's Choice Team Award",
-        year: "2022 & 2023",
+        year: "2022",
+        status: "Winner",
         description: "Hackathon team award.",
+      },
+      {
+        name: "Greatest Demo Award",
+        year: "2022",
+        status: "Winner",
+        description: "Hackathon individual award.",
       },
     ],
   },

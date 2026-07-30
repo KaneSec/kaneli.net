@@ -94,17 +94,27 @@ export default function RoleCard({ role }: RoleCardProps) {
           </h4>
           <ul className="flex flex-col gap-3" role="list">
             {role.awards.map((award) => (
-              <li key={award.name} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+              <li key={`${award.name}-${award.year}`} className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <span className="text-sm font-medium text-[var(--color-text-primary)]">
                   {award.name}
                 </span>
+                {award.status && (
+                  <span className="inline-flex items-center rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">
+                    {award.status}
+                  </span>
+                )}
+                {award.peerNominated && (
+                  <span className="inline-flex items-center rounded-full border border-[var(--color-border)] px-2.5 py-0.5 text-xs text-[var(--color-text-muted)]">
+                    Peer-nominated
+                  </span>
+                )}
                 {award.year && (
                   <span className="font-mono text-xs text-[var(--color-text-muted)]">
                     {award.year}
                   </span>
                 )}
                 {award.description && (
-                  <span className="w-full text-sm text-[var(--color-text-muted)]">
+                  <span className="w-full text-sm leading-relaxed text-[var(--color-text-muted)]">
                     {award.description}
                   </span>
                 )}
