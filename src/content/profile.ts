@@ -74,7 +74,7 @@ const profile: Profile = {
     "Team & Capability Building",
   ],
   // TODO: supply bio paragraph
-  bio: "Data Science and AI leader with 15+ years of experience building data products, machine learning systems, and large-scale analytics platforms across enterprise, government, academia, and technology. Most recently Head of Data Science & AI at Pearson (Faethm AI), leading global multidisciplinary teams to deliver production-grade AI systems and workforce intelligence products used across global markets. Experienced in building high-performing teams, defining AI strategy, and delivering solutions that balance scientific rigour with pragmatic business execution.",
+  bio: "Data Science and AI leader with 15+ years of experience building high-performing teams and delivering enterprise-scale data products, machine learning systems and analytics platforms across industry, government and academia. Most recently Head of Data Science & AI at Pearson, leading global multidisciplinary teams to develop production-grade AI systems and workforce intelligence products used across international markets. Combines deep technical expertise with strategic leadership to translate complex business challenges into trusted, scalable solutions and measurable impact.",
   // TODO: update when new affiliation is confirmed
   affiliation: undefined,
   // TODO: confirm focus area titles and descriptions
