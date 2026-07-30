@@ -1,6 +1,8 @@
 # kaneli.net
 
-Personal website of Kane Li, PhD — Data Science and AI leader, researcher, educator and writer.
+Personal website of Kane Li, Data Science and AI leader.
+
+**Live site:** [kaneli.net](https://www.kaneli.net)
 
 ## Stack
 
