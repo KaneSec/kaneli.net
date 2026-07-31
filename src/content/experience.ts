@@ -162,7 +162,7 @@ const experience: Role[] = [
       {
         name: "Interactive Workforce Intelligence Applications",
         description:
-          "Designed and developed applications in D3.js — Career Pathways, Role Explorer, Skills Network, Compensation Explorer, and Occupation Explorer — enabling exploration of career mobility, skill demand, and workforce trends through visual analytics.",
+          "Designed and developed applications in D3.js, including Career Pathways, Role Explorer, Skills Network, Compensation Explorer, and Occupation Explorer, enabling exploration of career mobility, skill demand, and workforce trends through visual analytics.",
       },
       {
         name: "Skill Analytics Pipeline",
