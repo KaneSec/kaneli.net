@@ -52,7 +52,6 @@ const experience: Role[] = [
       "Led development and governance of workforce ontologies covering 1,400+ occupations, 8,000+ skills, and 20,000+ tasks, forming the foundation of workforce intelligence products and APIs used by enterprise and government clients globally.",
       "Led development of large-scale AI and analytics systems built on 100M+ job advertisements annually and 600M+ historical job records, enabling workforce planning, skills intelligence, and labour-market analytics across AU, CA, UK, and US.",
       "Established organisation-wide standards for model verification, validation, evaluation, monitoring, and deployment across machine learning, predictive analytics, and generative AI initiatives.",
-      "Led the Data Science & AI capability transition during Pearson’s global operating model transformation, including international team design, knowledge transfer, and establishment of a new Data Science & AI team.",
     ],
     awards: [
       {
